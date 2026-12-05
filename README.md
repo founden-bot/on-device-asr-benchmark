@@ -89,6 +89,8 @@ Accents (EdAcc), background noise, Bluetooth headset audio, Parkinson's speech a
 ## Elsewhere
 
 - Write-up with the results table: [DEV Community](https://dev.to/yapapp/parakeet-v3-vs-whisper-vs-apples-on-device-model-in-25-languages-every-transcript-published-3bjo)
+- Technical deep-dive on Hashnode: [Benchmarking on-device Parakeet v3 vs Whisper v3 Turbo across 25 languages](https://yapapp.hashnode.dev/benchmarking-on-device-parakeet-v3-vs-whisper-v3-turbo-across-25-languages-on-apple-silicon)
+- Pricing & one-time annual licence ($69, no subscription renewal): [yapapp.cc/pricing#prepaid](https://yapapp.cc/pricing#prepaid)
 - The same files as a Kaggle dataset: [kaggle.com/datasets/yapappcc/on-device-asr-parakeet-vs-whisper-vs-apple](https://www.kaggle.com/datasets/yapappcc/on-device-asr-parakeet-vs-whisper-vs-apple)
 
 ## License and citation
