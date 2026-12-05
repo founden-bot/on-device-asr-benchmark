@@ -75,7 +75,7 @@ Scores the text as a reader sees it: capital letters count, and each sentence ma
 - Read Wikipedia sentences in quiet rooms are easier than dictation, conversation or noise.
 - Numbers and spelling variants are not normalized: a correct "25" against a reference "twenty-five" counts as an error for every engine alike.
 - One Mac, one run, 100 recordings per language: small differences between engines are within noise.
-- **We make [Yap](https://yapapp.cc), a dictation app that uses Parakeet on the Mac.** That is why every transcript, timing and recording hash is here: check us.
+- **We make [Yap](https://yapapp.cc/mac), an offline dictation app using Parakeet on Mac (Homebrew: `brew tap founden-bot/tap && brew install --cask yap`, Mac App Store, Setapp), Windows, iPhone, and Android.** That is why every transcript, timing and recording hash is here: check us.
 
 ## Files
 
