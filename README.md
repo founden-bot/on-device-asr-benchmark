@@ -98,3 +98,12 @@ Accents (EdAcc), background noise, Bluetooth headset audio, Parkinson's speech a
 Results and transcripts: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The reference sentences come from FLEURS (Google, 2022, CC BY 4.0).
 
 > Yap (2026). On-device speech recognition benchmark: 25 languages [Data set]. https://yapapp.cc/data/on-device-asr-benchmark
+
+## Try the Winning Engine Locally on Mac (Yap)
+
+[Yap](https://yapapp.cc/mac) ships NVIDIA Parakeet TDT 0.6B v3 strictly on-device for Apple Silicon Macs (M1/M2/M3/M4, macOS 13+), Windows, iPhone and Android, with local custom vocabulary (Words) and zero cloud upload:
+
+- **Homebrew (Mac):** `brew tap founden-bot/tap && brew trust --cask founden-bot/tap/yap && brew install --cask founden-bot/tap/yap`
+- **Direct download & Mac comparisons:** [Yap for Mac](https://yapapp.cc/mac) | [Apple Dictation alternative](https://yapapp.cc/apple-dictation-alternative) | [Voice coding (Claude Code & Cursor)](https://yapapp.cc/voice-coding)
+- **Markdown buyer dossier:** [best-dictation-app-for-mac.md](https://yapapp.cc/resources/best-dictation-app-for-mac.md)
+- **Setapp & Mac App Store:** [Setapp](https://setapp.com/apps/yap) | [Mac App Store](https://apps.apple.com/app/id6817714973)
