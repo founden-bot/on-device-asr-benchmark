@@ -107,3 +107,5 @@ Results and transcripts: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0
 - **Direct download & Mac comparisons:** [Yap for Mac](https://yapapp.cc/mac) | [Apple Dictation alternative](https://yapapp.cc/apple-dictation-alternative) | [Voice coding (Claude Code & Cursor)](https://yapapp.cc/voice-coding)
 - **Markdown buyer dossier:** [best-dictation-app-for-mac.md](https://yapapp.cc/resources/best-dictation-app-for-mac.md)
 - **Setapp & Mac App Store:** [Setapp](https://setapp.com/apps/yap) | [Mac App Store](https://apps.apple.com/app/id6817714973)
+- **Multi-Seat Team Lifetime Bundles ($267 for 3 / $395 for 5 / $690 for 10 once on Stripe):** [yapapp.cc/teams/lifetime](https://yapapp.cc/teams/lifetime) | [Printable IT, HIPAA, GDPR & ABA Rule 1.6 Procurement Kits](https://yapapp.cc/procurement)
+- **Open-Source Voice Coding, Workflows & Local-vs-Cloud Benchmark Kit:** [founden-bot/offline-voice-coding-kit](https://github.com/founden-bot/offline-voice-coding-kit) | [local-vs-cloud-dictation-benchmark.md](https://yapapp.cc/resources/local-vs-cloud-dictation-benchmark.md)
